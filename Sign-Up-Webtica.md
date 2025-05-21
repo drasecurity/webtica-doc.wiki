@@ -36,11 +36,18 @@ Once registered with the Authenticator App, please enter the one-time code and e
 
 ## Step 6: Activation via Email Link
 
-An activation step is required to proceed. Please check back the email for link or code which will bring you back here.
+An activation step is required to proceed. Please check back the email for link or code which will bring you back to Sign In Page.
 
 ![image](https://github.com/user-attachments/assets/f312a872-7701-4c1e-83aa-de765ac6c695)
 
-## Step 7: Launch into Webtica
+## Step 7: Redirect to Webtica Sign In Page
+
+Proceed with newly registered username and password.
+![image](https://github.com/user-attachments/assets/8ec0e9a7-51ea-400f-b9c6-dbec8fcca036)
+![image](https://github.com/user-attachments/assets/2edccc26-1bff-4dab-afc7-7d530eb38906)
+
+
+## Step 8: Launch into Webtica
 
 The main page of the Webtica is shown. Please follow the Webtica guideline to proceed. You may refer to [Webtica Sign In & Walkthrough](https://github.com/drasecurity/webtica-doc/wiki/Webtica-Sign-In-&-Walkthrough) for the exciting features in Webtica.
 
