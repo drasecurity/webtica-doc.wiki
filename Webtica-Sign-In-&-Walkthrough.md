@@ -30,7 +30,7 @@ Test case setup: to create new test case, click new test case.
 
 ## Step 5: New Test Case via HAR
 
-Create new test case, you can manually input the steps or directly import from HAR file. To create HAR file, please follow the guideline in [Set up mitmproxy](https://github.com/drasecurity/webtica-docs/wiki/Set-up-mitmproxy-(included-mitmdump)) to record a HAR file. 
+Create new test case, you can manually input the steps or directly import from HAR file. To create HAR file, please follow the guideline in [Set up mitmproxy](https://github.com/drasecurity/webtica-doc/wiki/Set-up-mitmproxy-(included-mitmdump)) to record a HAR file. 
 
 ![image](https://github.com/user-attachments/assets/ec4ab8c1-b7bf-4868-a284-3520c74d571a)
 
@@ -127,11 +127,11 @@ Besides "Save" the HAR file, and "Test" to start trial of a test plan. You can u
 
 For further management information, please refer to:
 
-[Webtica - Account Management](https://github.com/drasecurity/webtica-docs/wiki/Webtica-%E2%80%90-Account-Management)
+[Webtica - Account Management](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Account-Management)
 
-[Webtica - Organization](https://github.com/drasecurity/webtica-docs/wiki/Webtica-%E2%80%90-Organization)
+[Webtica - Organization](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Organization)
 
-[Webtica - Settings](https://github.com/drasecurity/webtica-docs/wiki/Webtica-%E2%80%90-Settings)
+[Webtica - Settings](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Settings)
 
 
 
