@@ -4,11 +4,11 @@
 
 An invitation email sent by Webtica, like the following, contains a link to proceed. Simply click the blue button or copy and paste the link to your favour browser and will be redirected to the next step.
 
-![image](https://github.com/user-attachments/assets/dc21f97e-af32-4cb1-845e-94432a7684d0)
+![image](https://github.com/user-attachments/assets/7e77b53e-36a9-48aa-8fc2-5b0cfaaf31dd)
 
 
 ## Step 2: Redirect to Sign Up Webtica
 
 Once clicked on the link from invitation, the Webtica Sign Up page will launch. Please follow the steps in [Sign Up Webtica](https://github.com/drasecurity/webtica-doc/wiki/Sign-Up-Webtica).
 
-![image](https://github.com/user-attachments/assets/0eefb56c-4eba-4809-bd4c-fed1d8cc7ea9)
+![image](https://github.com/user-attachments/assets/75bc7d5f-b6a7-4b01-a63b-596838bec48e)
