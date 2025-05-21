@@ -45,6 +45,6 @@ An activation step is required to proceed. Please check back the email for link 
 
 ## Step 7: Launch into Webtica
 
-The main page of the Webtica is shown. Please follow the Webtica guideline to proceed. You may refer to [Webtica Sign In & Walkthrough](https://github.com/drasecurity/webtica-docs/wiki/Webtica-Sign-In-&-Walkthrough) for the exciting features in Webtica.
+The main page of the Webtica is shown. Please follow the Webtica guideline to proceed. You may refer to [Webtica Sign In & Walkthrough](https://github.com/drasecurity/webtica-doc/wiki/Webtica-Sign-In-&-Walkthrough) for the exciting features in Webtica.
 
 ![image](https://github.com/user-attachments/assets/9c8533bb-0a29-47b7-b89a-ce6fba1d04e8)
