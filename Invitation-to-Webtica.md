@@ -9,6 +9,6 @@ An invitation email sent by Webtica, like the following, contains a link to proc
 
 ## Step 2: Redirect to Sign Up Webtica
 
-Once clicked on the link from invitation, the Webtica Sign Up page will launch. Please follow the steps in [Sign Up Webtica](https://github.com/drasecurity/webtica-docs/wiki/Sign-Up-Webtica).
+Once clicked on the link from invitation, the Webtica Sign Up page will launch. Please follow the steps in [Sign Up Webtica](https://github.com/drasecurity/webtica-doc/wiki/Sign-Up-Webtica).
 
 ![image](https://github.com/user-attachments/assets/0eefb56c-4eba-4809-bd4c-fed1d8cc7ea9)
