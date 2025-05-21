@@ -3,7 +3,7 @@
 ## Step 1: Setting - Users
 
 Here, the Setting of the current account is shown. You can browse the account, license and billing information.
-The User information shows the Action to be performed on the authorized Users. Select a particular user and click "Edit" for further setup.
+The User information shows the Action to be performed on the authorized Users. Select a particular user and click "Edit" for further setup i.e. grant the designated roles (admin / user / Billing User).
 
 ![image](https://github.com/user-attachments/assets/5c43510b-e868-4995-85e7-1bfce872e2a4)
 
