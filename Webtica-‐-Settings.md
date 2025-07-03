@@ -45,11 +45,11 @@ Once subscribed, the details of the newly subscribed plan will be shown in this 
 
 ### 2.2 Change Plan
 
-To change from the existing plan, simply click "Change Plan" from the menu
+To change from the existing plan, simply click "Change Plan" from the menu and click "Choose Plan" for the desired plan.
 
 ![image](https://github.com/user-attachments/assets/90625d42-d480-4e31-85eb-75f5c63a7bd1)
 
-And select the desired feature set.
+Click "Confirm" to proceed with the payment in new plan.
 
 ![image](https://github.com/user-attachments/assets/2c327ea0-ad4a-464a-8c88-b4bba7c619bc)
 
@@ -61,7 +61,7 @@ Click "Cancel Plan" in case of cancellation.
 
 ![image](https://github.com/user-attachments/assets/cdcb8477-5c12-49f4-9a59-5efe117f48a4)
 
-
+Click "Confirm" for the cancellation.
 
 Details of License (OnPerm) will be displayed once clicking the menu item.
 
