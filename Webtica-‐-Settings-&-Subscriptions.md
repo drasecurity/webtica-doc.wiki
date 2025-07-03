@@ -1,4 +1,4 @@
-# Webtica Settings
+# Webtica Settings & Subscriptions
 
 ## Step 1: Setting - Users
 
