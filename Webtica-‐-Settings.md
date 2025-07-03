@@ -18,9 +18,15 @@ License information shows the current license registered with the account. The a
 Details of License (SaaS) will be displayed once clicking the menu item. Click "Edit" for further setup i.e. grant the designated roles (admin / viewer / Editor).
 ![image](https://github.com/user-attachments/assets/13b0f82a-3e9c-4ef8-8984-d1b5fd2fd1fd)
 
+To change subscription
+
 ![image](https://github.com/user-attachments/assets/28515277-ee76-430c-83c8-fd2329ed7e3a)
 
+Choose the plan
+
 ![image](https://github.com/user-attachments/assets/1c0f24ea-865c-4f9d-8c20-cd24224dccbd)
+
+Enter the payment details
 
 ![image](https://github.com/user-attachments/assets/45dbe828-05dd-4286-a966-b921b37832c1)
 
@@ -28,9 +34,15 @@ Details of License (SaaS) will be displayed once clicking the menu item. Click "
 
 ![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
 
+Change Plan
+
 ![image](https://github.com/user-attachments/assets/90625d42-d480-4e31-85eb-75f5c63a7bd1)
 
 ![image](https://github.com/user-attachments/assets/317f82fe-a19a-4061-be00-1abf1a1ca930)
+
+Cancel
+
+![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
 
 ![image](https://github.com/user-attachments/assets/cdcb8477-5c12-49f4-9a59-5efe117f48a4)
 
