@@ -34,6 +34,11 @@ Enter the payment details
 
 ![image](https://github.com/user-attachments/assets/9e1391af-fe19-4ff2-b883-2dac098097f6)
 
+For some card requiring further authentication, further step is needed in between, the following shows one example of authentication screen.
+
+![image](https://github.com/user-attachments/assets/8453e139-a564-4b64-91d6-c01cc9cb3253)
+
+
 Once subscribed, the details of the newly subscribed plan will be shown in this page. 
 
 ![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
