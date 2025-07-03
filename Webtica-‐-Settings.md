@@ -18,11 +18,13 @@ License information shows the current license registered with the account. The a
 Details of License (SaaS) will be displayed once clicking the menu item. Click "Edit" for further setup i.e. grant the designated roles (admin / viewer / Editor).
 ![image](https://github.com/user-attachments/assets/13b0f82a-3e9c-4ef8-8984-d1b5fd2fd1fd)
 
-To change subscription
+### 2.1 Subscribing to a new plan
+
+To change the subscription package, click "Change Plan"
 
 ![image](https://github.com/user-attachments/assets/28515277-ee76-430c-83c8-fd2329ed7e3a)
 
-Choose the plan
+Choose the desired plan, each plan will have different features, payment schedule and paying currency
 
 ![image](https://github.com/user-attachments/assets/1c0f24ea-865c-4f9d-8c20-cd24224dccbd)
 
@@ -32,15 +34,23 @@ Enter the payment details
 
 ![image](https://github.com/user-attachments/assets/9e1391af-fe19-4ff2-b883-2dac098097f6)
 
+Once subscribed, the details of the newly subscribed plan will be shown in this page. 
+
 ![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
 
-Change Plan
+### 2.2 Change Plan
+
+To change from the existing plan, simply click "Change Plan" from the menu
 
 ![image](https://github.com/user-attachments/assets/90625d42-d480-4e31-85eb-75f5c63a7bd1)
 
+And select the desired feature set.
+
 ![image](https://github.com/user-attachments/assets/317f82fe-a19a-4061-be00-1abf1a1ca930)
 
-Cancel
+### 2.3 Cancellation
+
+Click "Cancel Plan" in case of cancellation.
 
 ![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
 
