@@ -16,12 +16,26 @@ Select a particular user and click "Edit" for further setup and granting the des
 License information shows the current license registered with the account. The account capabilities such as expiry date, team size and test case limits can also be found in this page. The SaaS license is a web-register license and entitled to try 5 test cases. The OnPerm license is for on premise installation where dedicated system will be deployed to run test cases, the number of test cases in OnPerm license is dependent on the package. You may refer to our product page for more information.
 
 Details of License (SaaS) will be displayed once clicking the menu item. Click "Edit" for further setup i.e. grant the designated roles (admin / viewer / Editor).
-![image](https://github.com/user-attachments/assets/db581114-139d-4fbc-b1a1-c223c023dc44)
+![image](https://github.com/user-attachments/assets/13b0f82a-3e9c-4ef8-8984-d1b5fd2fd1fd)
 
-![image](https://github.com/user-attachments/assets/a9fcedf0-7491-42fc-8acc-80aa24469467)
+![image](https://github.com/user-attachments/assets/28515277-ee76-430c-83c8-fd2329ed7e3a)
+
+![image](https://github.com/user-attachments/assets/1c0f24ea-865c-4f9d-8c20-cd24224dccbd)
+
+![image](https://github.com/user-attachments/assets/45dbe828-05dd-4286-a966-b921b37832c1)
+
+![image](https://github.com/user-attachments/assets/9e1391af-fe19-4ff2-b883-2dac098097f6)
+
+![image](https://github.com/user-attachments/assets/6cb35dc2-949a-49b8-ab13-c4cd3a98cf4d)
+
+![image](https://github.com/user-attachments/assets/90625d42-d480-4e31-85eb-75f5c63a7bd1)
+
+![image](https://github.com/user-attachments/assets/317f82fe-a19a-4061-be00-1abf1a1ca930)
+
+![image](https://github.com/user-attachments/assets/cdcb8477-5c12-49f4-9a59-5efe117f48a4)
+
 
 
 Details of License (OnPerm) will be displayed once clicking the menu item.
 
-![image](https://github.com/user-attachments/assets/8ae96f39-704e-49cb-a385-1220fc74e296)
 
