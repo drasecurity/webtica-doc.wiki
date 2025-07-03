@@ -24,17 +24,17 @@ To change the subscription package, click "Change Plan"
 
 ![image](https://github.com/user-attachments/assets/28515277-ee76-430c-83c8-fd2329ed7e3a)
 
-Choose the desired plan, each plan will have different features, payment schedule and paying currency
+Choose the desired plan, each plan has different features, with different options in payment schedule and payment currency. Click "Choose Plan" to confirm.
 
 ![image](https://github.com/user-attachments/assets/1c0f24ea-865c-4f9d-8c20-cd24224dccbd)
 
-Enter the payment details
+Next, the setup will be directed to a payment page. Simply enter the payment details to go through.
 
 ![image](https://github.com/user-attachments/assets/45dbe828-05dd-4286-a966-b921b37832c1)
 
 ![image](https://github.com/user-attachments/assets/9e1391af-fe19-4ff2-b883-2dac098097f6)
 
-For some card requiring further authentication, further step is needed in between, the following shows one example of authentication screen.
+For some payment options requiring further authentication, further step is needed in between, the following shows one example of authentication screen.
 
 ![image](https://github.com/user-attachments/assets/8453e139-a564-4b64-91d6-c01cc9cb3253)
 
@@ -51,7 +51,7 @@ To change from the existing plan, simply click "Change Plan" from the menu
 
 And select the desired feature set.
 
-![image](https://github.com/user-attachments/assets/317f82fe-a19a-4061-be00-1abf1a1ca930)
+![image](https://github.com/user-attachments/assets/2c327ea0-ad4a-464a-8c88-b4bba7c619bc)
 
 ### 2.3 Cancellation
 
