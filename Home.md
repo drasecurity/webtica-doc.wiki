@@ -18,7 +18,7 @@
 
 ### [Webtica - Organization](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Organization)
 
-### [Webtica - Settings](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Settings)
+### [Webtica - Subscriptions & Settings](https://github.com/drasecurity/webtica-doc/wiki/Webtica-%E2%80%90-Subscriptions-&-Settings)
 
 ![image](https://github.com/user-attachments/assets/016ac9bc-29a2-4082-93ff-99dd23788ed7)
 
