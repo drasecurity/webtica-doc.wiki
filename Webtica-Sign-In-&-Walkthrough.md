@@ -114,7 +114,7 @@ Simply press "Start Auto-Refresh" to reload the QR code.
 
 Test Result Viewing, in test result, users can observe each test requests with their respective response header and response content.
 
-![image](https://github.com/user-attachments/assets/012d4a05-b799-494e-8294-2c99c0c3fae7)
+![image](https://github.com/user-attachments/assets/5503a6f5-43e8-4f6e-ae3f-37417afc1782)
 
 ## Step 11: Save/Test/NOW Test
 
@@ -122,7 +122,15 @@ Besides "Save" the HAR file, and "Test" to start trial of a test plan. You can u
 
 ![image](https://github.com/user-attachments/assets/f8091160-8da6-4e73-8f86-903f0f741bdc)
 
-## Step 12: Miscellaneous: Settings, Organizations, Account Management
+
+## Step 12: Generate OpenAPI Doc
+
+To generate OpenAPI Doc, toggle the switch in "Generate OpenAPI Doc"
+
+![image](https://github.com/user-attachments/assets/19a713f6-63c9-45df-8370-ac363f8a1c2b)
+
+
+## Step 13: Miscellaneous: Settings, Organizations, Account Management
 
 For further management information, please refer to:
 
